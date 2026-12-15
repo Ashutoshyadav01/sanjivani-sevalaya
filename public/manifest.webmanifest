@@ -1,0 +1,17 @@
+{
+  "name": "Sanjivani Sewalaya Nursing & Maternity Home",
+  "short_name": "Sanjivani Sewalaya",
+  "description": "Hospital information, appointments and contact for Sanjivani Sewalaya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#174f66",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
