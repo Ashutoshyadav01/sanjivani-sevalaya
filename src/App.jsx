@@ -30,7 +30,6 @@ const navItems = [
 function Logo({ light = false }) {
   return (
     <Link className="brand" to="/" aria-label="Sanjivani Sewalaya home">
-      <span className="brand-mark"><HeartPulse size={23} /></span>
       <span className={light ? 'brand-text brand-text-light' : 'brand-text'}>
         <strong>Sanjivani Sewalaya</strong>
         <small>Nursing & Maternity Home</small>
