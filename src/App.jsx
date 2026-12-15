@@ -73,78 +73,22 @@ function SectionHeading({ eyebrow, title, text, center = false, light = false })
 }
 
 export function Hero() {
-  const slides = [
-    {
-      title: <>Compassionate Healthcare for <em>You and Your Family</em></>,
-      text: 'Quality medical, surgical and maternity care for families in Jhusi, Prayagraj. We are committed to providing accessible and compassionate healthcare.',
-      image: 'https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=85',
-      alt: 'Doctor consulting with a patient',
-    },
-    {
-      title: <>Supporting <em>Women and Mothers</em> with Compassion</>,
-      text: 'Personalised support for pregnancy-related care, maternity services and gynaecological consultations.',
-      image: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=1200&q=85',
-      alt: 'Mother and newborn in maternity care',
-    },
-    {
-      title: <>Trusted Medical Care <em>Close to Home</em></>,
-      text: 'General medical, surgical and orthopaedic consultations for patients and families in Jhusi and Prayagraj.',
-      image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85',
-      alt: 'Medical professional providing patient care',
-    },
-  ]
-  const [activeSlide, setActiveSlide] = useState(0)
-  const [paused, setPaused] = useState(false)
-
-  useEffect(() => {
-    if (paused) return undefined
-    const timer = window.setInterval(() => {
-      setActiveSlide((current) => (current + 1) % slides.length)
-    }, 6000)
-    return () => window.clearInterval(timer)
-  }, [paused, slides.length])
-
-  const previousSlide = () => setActiveSlide((current) => (current - 1 + slides.length) % slides.length)
-  const nextSlide = () => setActiveSlide((current) => (current + 1) % slides.length)
-  const slide = slides[activeSlide]
-
   return (
     <main>
       <section
         className="hero-section home-carousel"
         id="home"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
-        onFocusCapture={() => setPaused(true)}
-        onBlurCapture={(event) => {
-          if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false)
-        }}
-        aria-roledescription="carousel"
-        aria-label="Hospital care highlights"
+        aria-label="Sanjivani Sewalaya hospital care"
       >
-        <img key={slide.image} className="home-carousel-image" src={slide.image} alt="" />
+        <img className="home-carousel-image" src={doctorImage} alt="Doctor at Sanjivani Sewalaya" />
         <div className="container home-carousel-content">
-          <div className="hero-copy" key={`copy-${activeSlide}`} aria-live="polite">
-            <span className="hero-tag"><span /> Caring for Families in Jhusi</span>
-            <h1>{slide.title}</h1>
-            <p>{slide.text}</p>
+          <div className="hero-copy ">
+            <p>Quality medical, surgical and maternity care for families in Jhusi, Prayagraj. We are committed to providing accessible and compassionate healthcare.</p>
             <div className="hero-actions">
               <Link className="btn btn-primary" to="/contact">Book an Appointment <ArrowRight size={18} /></Link>
               <a className="btn btn-outline" href={hospitalConfig.phoneLink}><Phone size={18} /> Call Hospital</a>
             </div>
           </div>
-        </div>
-        <div className="carousel-dots" aria-label="Choose a slide">
-          {slides.map((item, index) => (
-            <button
-              key={item.alt}
-              type="button"
-              className={index === activeSlide ? 'carousel-dot active' : 'carousel-dot'}
-              onClick={() => setActiveSlide(index)}
-              aria-label={`Show slide ${index + 1}: ${item.alt}`}
-              aria-current={index === activeSlide ? 'true' : undefined}
-            />
-          ))}
         </div>
       </section>
     </main>

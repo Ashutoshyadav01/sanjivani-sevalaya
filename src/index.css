@@ -58,23 +58,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 
 .hero-section { overflow: hidden; }
 .home-carousel { position: relative; display: flex; min-height: clamp(520px, 42vw, 620px); align-items: center; isolation: isolate; color: white; background: #193a4c; }
-.home-carousel::after { position: absolute; z-index: -1; inset: 0; content: ""; background: linear-gradient(90deg, rgba(7,25,36,.82) 0%, rgba(7,25,36,.58) 44%, rgba(7,25,36,.12) 100%), linear-gradient(0deg, rgba(7,25,36,.24), transparent 38%); }
-.home-carousel-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; animation: hero-image-enter .85s ease both; }
-.home-carousel-content { position: relative; z-index: 1; display: flex; align-items: center; min-height: inherit; padding-top: 40px; padding-bottom: 60px; }
+.home-carousel::after { position: absolute; z-index: -1; inset: 0; content: ""; background: linear-gradient(90deg, rgba(7,25,36,.58) 0%, rgba(7,25,36,.38) 44%, rgba(7,25,36,.04) 100%), linear-gradient(0deg, rgba(7,25,36,.16), transparent 38%); }
+.home-carousel-image { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; opacity: 1; animation: hero-image-enter .85s ease both; }
+.home-carousel-content { position: relative; z-index: 1; display: flex; align-items: center; min-height: inherit; padding-top: 400px; padding-bottom: 60px; }
 .hero-copy { max-width: 720px; padding: 44px 0; }
-.hero-tag { display: inline-flex; align-items: center; gap: 9px; color: #b6e5df; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.hero-tag { display: inline-flex; align-items: center; gap: 9px; color: rgba(182,229,223,.78); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .hero-tag span { width: 28px; height: 2px; background: #b6e5df; }
-.hero-copy h1 { max-width: 720px; margin: 18px 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(48px, 5.5vw, 76px); line-height: 1.04; letter-spacing: -.035em; color: white; }
-.hero-copy h1 em { color: #c2e9e1; font-style: normal; }
-.hero-copy > p { max-width: 600px; color: rgba(255,255,255,.9); font-size: 17px; line-height: 1.75; }
+.hero-copy h1 { max-width: 720px; margin: 18px 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(48px, 5.5vw, 76px); line-height: 1.04; letter-spacing: -.035em; color: rgba(255,255,255,.82); text-shadow: 0 2px 18px rgba(7,25,36,.24); }
+.hero-copy h1 em { color: rgba(194,233,225,.78); font-style: normal; }
+.hero-copy > p { max-width: 600px; color: rgba(255,255,255,.72); font-size: 17px; line-height: 1.75; text-shadow: 0 2px 14px rgba(7,25,36,.22); }
 .hero-actions { display: flex; gap: 12px; margin-top: 31px; }
 .home-carousel .btn-outline { color: white; border-color: rgba(255,255,255,.68); background: rgba(255,255,255,.08); }
 .home-carousel .btn-outline:hover { background: rgba(255,255,255,.18); }
-.carousel-dots { position: absolute; z-index: 2; right: max(28px, calc((100vw - 1180px) / 2)); bottom: 34px; display: flex; align-items: center; gap: 11px; }
-.carousel-dot { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.62); cursor: pointer; transition: width .25s ease, background .25s ease, transform .2s ease; }
-.carousel-dot.active { width: 28px; border-radius: 8px; background: white; }
-.carousel-dot:hover { transform: scale(1.12); }
-
 .hero-copy { animation: hero-copy-enter .72s cubic-bezier(.22,.75,.32,1) both; }
 
 .quick-actions { position: relative; z-index: 4; background: white; border-bottom: 1px solid #edf2f5; }
@@ -118,7 +113,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     animation: none;
   }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .carousel-dot, .department-card, .why-grid article,
+  .department-card, .why-grid article,
   .service-card, .facility-grid article { transition: none; }
 }
 
@@ -413,7 +408,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .hero-copy > p { font-size: 15px; }
   .hero-actions { align-items: stretch; flex-direction: column; }
   .hero-actions .btn { width: 100%; }
-  .carousel-dots { right: 18px; bottom: 20px; }
   .section-heading h2, .maternity-copy h2, .appointment-copy h2 { font-size: 34px; }
   .about-media { height: 330px; }
   .about-accent { right: -2px; }
