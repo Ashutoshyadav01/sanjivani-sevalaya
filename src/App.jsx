@@ -233,18 +233,18 @@ export function DoctorProfile() {
     <section className="doctor-section" id="doctor">
       <div className="container doctor-grid">
         <div className="doctor-media">
-          <img src={doctorImage} alt="Dr Arvind Srivastava, MBBS, MD" />
+          <img src={doctorImage} alt="Dr Arvind kumar Srivastava, MBBS, MD" />
         </div>
         <div className="doctor-copy">
           <span className="eyebrow">Meet Your Doctor</span>
-          <h2>Dr Arvind Srivastava</h2>
+          <h2>Dr Arvind kumar Srivastava</h2>
           <p className="doctor-credentials">MBBS, MD <span /> Surgeon</p>
-          <p>Dr Arvind Srivastava provides focused medical and surgical care with a compassionate, patient-first approach for individuals and families in Jhusi and Prayagraj.</p>
+          <p>Dr Arvind kumar Srivastava provides focused medical and surgical care with a compassionate, patient-first approach for individuals and families in Jhusi and Prayagraj.</p>
           <div className="doctor-details">
             <div><Stethoscope size={22} /><span><strong>Medical & Surgical Care</strong><small>Consultation and clinical support</small></span></div>
             <div><HeartPulse size={22} /><span><strong>Patient-Focused Approach</strong><small>Personalised and respectful care</small></span></div>
           </div>
-          <Link className="btn btn-primary" to="/contact">Consult Dr Arvind Srivastava <ArrowRight size={18} /></Link>
+          <Link className="btn btn-primary" to="/contact">Consult Dr Arvind kumar Srivastava <ArrowRight size={18} /></Link>
         </div>
       </div>
     </section>
